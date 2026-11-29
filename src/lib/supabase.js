@@ -1,0 +1,19 @@
+import { createClient } from '@supabase/supabase-js'
+
+const url = import.meta.env.VITE_SUPABASE_URL
+const publishableKey = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY
+
+export const isSupabaseConfigured = Boolean(url && publishableKey)
+
+export const supabase = isSupabaseConfigured
+  ? createClient(url, publishableKey)
+  : null
+
+export function requireSupabase() {
+  if (!supabase) {
+    throw new Error(
+      'Supabase 설정이 없습니다. .env.local에 Project URL과 Publishable Key를 추가하세요.',
+    )
+  }
+  return supabase
+}
