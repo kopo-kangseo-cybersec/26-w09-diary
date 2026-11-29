@@ -181,6 +181,10 @@ function App() {
         </div>
         {loading ? (
           <p role="status" className="rounded-2xl bg-white p-8 text-center text-stone-600">일기를 불러오는 중...</p>
+        ) : error && entries.length === 0 ? (
+          <p className="rounded-2xl border border-dashed border-rose-200 bg-white p-8 text-center text-rose-700">
+            일기 데이터를 불러올 수 없습니다. 연결 설정을 확인한 뒤 다시 시도해 주세요.
+          </p>
         ) : visibleEntries.length === 0 ? (
           <p className="rounded-2xl border border-dashed border-stone-300 bg-white p-8 text-center text-stone-600">
             {entries.length ? '선택한 감정의 일기가 아직 없어요.' : '첫 번째 마음 기록을 남겨보세요.'}
