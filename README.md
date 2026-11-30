@@ -21,8 +21,8 @@
 
 ## 실행 및 배포 링크
 
-- Netlify 배포 URL: 미배포 — Netlify/GitHub 인증 및 Supabase 환경변수 설정 필요
-- GitHub Pages 배포 URL: 미배포 — Fork/push 및 Pages 설정 필요
+- Netlify 배포 URL: 미배포 — Netlify 계정 인증 및 배포 설정 대기
+- GitHub Pages 배포 URL: https://oska0706.github.io/26-w09-diary/
 - 로컬 실행: `.env.example`을 `.env.local`로 복사해 Project URL과 Publishable Key를 입력한 뒤 `npm install && npm run dev`
 - 빌드/정적 검사: `npm run build`, `npm run lint` 통과
 
